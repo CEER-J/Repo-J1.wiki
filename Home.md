@@ -1,0 +1,6 @@
+
+## group info:
+
+| SL | NAME| BRANCH | HOBBIES | RESIDENCE | PHOTO |
+| -- | ------ | ----- | ------- | -------- | ------ |
+| 1 | Pratik Kesarkar | Computer Science[AI] | playing cricket, coding, reading comics | Belgaum |<img src=" ![Picsart_22-09-12_22-43-36-244](https://user-images.githubusercontent.com/120187552/209693407-1a47a9ad-70f6-487e-b07c-ab28219f1769.jpg)"
