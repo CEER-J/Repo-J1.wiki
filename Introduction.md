@@ -1,5 +1,5 @@
 
-## group info:
+## Group info:
 
 | SL | NAME| BRANCH | HOBBIES | RESIDENCE | PHOTO |
 | -- | ------ | ----- | ------- | -------- | ------ |
