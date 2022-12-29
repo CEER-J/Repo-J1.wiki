@@ -11,5 +11,17 @@ Serial   No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 6 | SENSORS |   |   |   |  
 7 | SLIDES |   |   |   | 
 
+## Morphological chart
+
+Serial  No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
+-- | -- | -- | -- | -- | --
+1 | MOTOR |   |   |   |
+2 | SHEETS | Steel sheet | Copper sheet |   |
+3 | LED LIGHTS | Red DIP LED light | Green DIP LED Light | Yellow DIP LED Light | DIP LED Light 
+4 | SPATULA | Rubber spatula  | Silicon spatula  | Whisk | Stainless steel slotted spatula
+5 | VESSEL | Steel bowl  | Cauldron  |   | Glass tray
+6 | SENSORS | Digital temperature | Acceleration sensor | Vaccum sensor | Rotating sensor |
+7 | SLIDES | Metal Slide |   | Slide  |
+  
 
   
