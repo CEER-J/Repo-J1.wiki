@@ -7,3 +7,9 @@
 | 3 | Acrylic sheet | 0.304 | 0.071 | 0.004 | 0.700 | 0.000086 | 1 | 0.700 | 0.000086 |
 | 4 | L-clamps      |       |       |       |  0.2  |          | 12| 2.4   |          |
 | 5 | Nuts          |       |       |       |  0.20 |          | 20|  4    |          |
+
+
+
+
+| SL | Unit embodied energy(MJ/Kg) | Unit embodied energy(MJ/m^3)  | Total embodied enery |  
+| -- | ------ | ----- | ------- | 
