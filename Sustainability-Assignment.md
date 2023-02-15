@@ -2,4 +2,4 @@
 
 | SL | materials | L(m)  | W(m)  | T / D(m) | weight(Kg)| volume | quantity | total weight | total volume |
 | -- | ------ | ----- | ------- | -------- | ------ | ---- | ---- | ---- | --- |
-| 1 | Acrylic sheet | 0.304 | 0.0635 | 0.127 |   | 0.00245 | 
+| 1 | Acrylic sheet | 0.304 | 0.127 | 0.004 | 0.800  | 0.00015 | 2 | 1.6 | 0.0003 |
