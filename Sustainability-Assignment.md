@@ -11,5 +11,11 @@
 
 
 
+
+
+
+
+
+
 | SL | Unit embodied energy(MJ/Kg) | Unit embodied energy(MJ/m^3)  | Total embodied enery |  
 | -- | ------ | ----- | ------- | 
