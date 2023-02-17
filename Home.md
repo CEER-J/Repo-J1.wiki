@@ -1,5 +1,5 @@
 ## Welcome to the Group-J1 wiki!
 
-## SEMI-AUTOMATIC MACHINE
+## Semi-Automatic Machine
 
-## MENTOR : PROFESSOR SACHIDANANDA T.G
+## Mentor : Professor SACHIDANANDA T.G
