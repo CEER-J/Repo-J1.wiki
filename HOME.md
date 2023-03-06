@@ -3,4 +3,4 @@
 ## Semi-Automatic Bhel Mixing Machine
 ## Umai Mix
 
-## Mentor : Professor SACHIDANANDA T.G
+## Mentor : Professor SACHIDANANDA T. G.
